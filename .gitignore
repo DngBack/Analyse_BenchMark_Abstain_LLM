@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# AbstentionBench Data
+# Ignore all downloaded dataset files (they can be re-downloaded from Hugging Face)
+AbstentionBench/data/
